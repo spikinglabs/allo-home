@@ -1,0 +1,9 @@
+/* Allo look: tokens copied from the allo.land hub (same as Outings). Fonts are self-hosted in Phase 1. */
+:root{--paper:#f6f5f2;--card:#fff;--ink:#17191b;--ink-soft:#5b6066;--line:#dddbd5;--tint:#ecebe6;--gold:#ffcc00;--gold-bg:#fff4c2;--r:14px}
+@media (prefers-color-scheme:dark){:root{--paper:#121314;--card:#1c1d1f;--ink:#ecebe8;--ink-soft:#a5a9ae;--line:#303235;--tint:#27292c;--gold-bg:#3a3212}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+.stripe{height:6px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,var(--gold) 66.6%)}
+main{max-width:720px;margin:0 auto;padding:32px 20px}
+h1{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:2rem;margin:.2em 0}
+.lead{color:var(--ink-soft)}
+nav a{color:var(--ink);margin-right:12px}
