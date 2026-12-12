@@ -1,0 +1,13 @@
+name = "allo-home"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# R2 bucket (EU jurisdiction) for reports and data, created in Phase 0 on the allo.land account:
+# [[r2_buckets]]
+# binding = "DATA"
+# bucket_name = "allo-home-data"
+# jurisdiction = "eu"

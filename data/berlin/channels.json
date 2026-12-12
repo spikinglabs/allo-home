@@ -1,0 +1,51 @@
+{
+  "city": "berlin",
+  "checked": "2026-12-12",
+  "official_portal": {
+    "name": "inberlinwohnen.de",
+    "url": "https://www.inberlinwohnen.de/",
+    "what": {
+      "en": "Joint listings of Berlin's 7 state-owned housing companies, plus a flat-swap portal. Register for the free personal flat finder to get matching offers.",
+      "de": "Gemeinsame Angebote der 7 landeseigenen Wohnungsunternehmen und ein Tauschportal. Mit dem kostenlosen persönlichen Wohnungsfinder kommen passende Angebote.",
+      "zh": "柏林7家市属住房公司的统一房源平台，另有换房平台。注册免费的个人找房功能可接收匹配房源。"
+    },
+    "source": "https://www.inberlinwohnen.de/"
+  },
+  "state_owned_companies": [
+    {"name": "Berlinovo", "url": "https://www.berlinovo.de/"},
+    {"name": "degewo", "url": "https://www.degewo.de/"},
+    {"name": "GESOBAU", "url": "https://www.gesobau.de/"},
+    {"name": "Gewobag", "url": "https://www.gewobag.de/"},
+    {"name": "HOWOGE", "url": "https://www.howoge.de/"},
+    {"name": "STADT UND LAND", "url": "https://www.stadtundland.de/"},
+    {"name": "WBM", "url": "https://www.wbm.de/"}
+  ],
+  "state_owned_facts": {
+    "flats": 404170,
+    "flats_as_of": "2025-12-31",
+    "avg_new_letting_rent_eur_m2": 9.31,
+    "avg_new_letting_year": 2025,
+    "vacancy_pct": 2.2,
+    "source": "https://www.berlin.de/sen/bauen/_assets/neubau/20260907_koopv_bericht-2025.pdf"
+  },
+  "cooperatives": {
+    "summary": {
+      "en": "Over 80 housing cooperatives let mainly to members. You buy member shares first; waiting lists of months to years are common. Often cheaper than the market.",
+      "de": "Über 80 Wohnungsbaugenossenschaften vermieten vor allem an Mitglieder. Erst Anteile kaufen; Wartelisten von Monaten bis Jahren sind üblich. Oft günstiger als der Markt.",
+      "zh": "柏林有80多家住房合作社，主要租给社员。需先购买社员股份，通常要排队数月到数年。租金往往低于市场。"
+    },
+    "sources": ["https://www.berlin.de/sen/wohnen/wissen-fuer-mieter/berliner-mietratgeber/wohnungsarten-und-wohnungsanmietung/"],
+    "list": [],
+    "todo": "Hand-collect each cooperative: website, whether it takes new members now, share amount, waiting list (AL-10 follow-up)."
+  },
+  "wbs": {
+    "who": {
+      "en": "Adults living in Berlin long term (at least 11 months). Non-EU citizens need a residence permit valid for at least 1 more year. Usually valid 1 year. Income limits depend on household size; the district office decides.",
+      "de": "Volljährige, die dauerhaft (mindestens 11 Monate) in Berlin leben. Nicht-EU-Bürger brauchen eine Aufenthaltserlaubnis, die noch mindestens 1 Jahr gilt. Meist 1 Jahr gültig. Einkommensgrenzen je nach Haushaltsgröße; das Bezirksamt entscheidet.",
+      "zh": "长期（至少11个月）住在柏林的成年人。非欧盟公民需持有剩余有效期至少1年的居留许可。一般有效1年。收入上限按家庭人数定，由区政府审批。"
+    },
+    "apply": "https://service.berlin.de/dienstleistung/120671/",
+    "income_limits": null,
+    "todo": "Copy current income limits from ssl.stadtentwicklung.berlin.de/wohnen/wbs/ (host blocked in the build session)."
+  }
+}
