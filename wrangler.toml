@@ -6,8 +6,8 @@ compatibility_date = "2026-12-01"
 directory = "./public"
 binding = "ASSETS"
 
-# R2 bucket (EU jurisdiction) for reports and data, created in Phase 0 on the allo.land account:
-# [[r2_buckets]]
-# binding = "DATA"
-# bucket_name = "allo-home-data"
-# jurisdiction = "eu"
+# Reports and data stay in the EU (bucket created by deploy.yml on the SpikingLabs account).
+[[r2_buckets]]
+binding = "DATA"
+bucket_name = "allo-home-data"
+jurisdiction = "eu"
